@@ -1,212 +1,142 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=NEERAJ%20SINGH&fontSize=58&fontColor=36BCF7&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=58&descSize=18&color=0:0D1117,50:132A3A,100:203A43" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&section=header&text=NEERAJ%20SINGH&fontSize=60&fontColor=36BCF7&animation=fadeIn&fontAlignY=40&desc=Data%20Analytics%20%7C%20Machine%20Learning%20%7C%20Software%20Engineering&descAlignY=62&descSize=17&color=0:0D1117,50:132A3A,100:203A43" width="100%"/>
 
-<br/>
-
-<a href="mailto:neeraj140805@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/neeraj-singh-496205315/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/Neeraj-singh140805">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://leetcode.com/u/NeerajSingh1/">
-<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Turning+raw+data+into+decisions;Python+%7C+SQL+%7C+Tableau+%7C+Machine+Learning;B.Tech+CSE+%26+AI+at+Newton+School+of+Technology;200%2B+LeetCode+problems+solved" alt="Typing intro"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Turning+Data+into+Decisions+%F0%9F%93%8A;Building+with+Python+%7C+SQL+%7C+Tableau+%7C+AI;Exploring+Data+Analytics+%26+Machine+Learning;200%2B+LeetCode+Problems+Solved+%F0%9F%92%BB" />
+<a href="mailto:neeraj140805@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/neeraj-singh-496205315/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/Neeraj-singh140805"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://leetcode.com/u/NeerajSingh1/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Neeraj-singh140805&label=Profile%20Views&color=36BCF7&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Neeraj-singh140805&label=Profile%20Views&color=36BCF7&style=flat-square"/>
 
 </div>
 
 ---
 
-# 👋 Hi, I'm Neeraj
+## 👋 About Me
 
-### `Data Analyst` · `AI Student` · `Builder`
+I'm a **Computer Science & AI student** at **Newton School of Technology (Rishihood University)** who likes turning messy datasets into clear answers, and building software that puts those answers to work.
 
-I'm a **Computer Science & Artificial Intelligence student** at **Newton School of Technology, Rishihood University**, interested in turning messy datasets into useful insights and building intelligent software around them.
-
-My work sits at the intersection of:
-
-**📊 Data Analytics** → **🤖 Machine Learning** → **💻 Software Engineering** → **📈 Business Intelligence**
-
-I enjoy working on problems where **data, technology, and real-world decisions meet.**
+I care less about "here is a chart" and more about **"here is what to do next."**
 
 ```python
-neeraj = {
-    "education": "B.Tech CSE + AI",
-    "university": "Newton School of Technology",
-    "focus": [
-        "Data Analytics",
-        "Machine Learning",
-        "Business Intelligence",
-        "AI Engineering"
-    ],
-    "languages": ["Python", "SQL", "JavaScript"],
-    "currently_learning": "ML + Data Engineering"
-}
+class Neeraj:
+    role       = "Data Analyst in the making · AI student · Builder"
+    education  = "B.Tech CSE + AI @ Newton School of Technology (2024 – 2028)"
+    languages  = ["Python", "SQL", "JavaScript"]
+    strengths  = ["Data Cleaning", "EDA", "Dashboards", "Predictive Modeling"]
+    exploring  = ["Machine Learning", "Data Engineering", "AI Agents"]
+    open_to    = ["Internships", "Data/AI projects", "Hackathons", "Open source"]
 ```
 
 ---
 
-# ⚡ Quick Snapshot
+## ⚡ At a Glance
 
 <div align="center">
 
-|     💻 Coding     |     📊 Analytics     |      🤖 AI / ML     |     🎓 Education    |
-| :---------------: | :------------------: | :-----------------: | :-----------------: |
-| **200+** LeetCode | **5K+** Data Records |     ML Projects     | **B.Tech CSE + AI** |
-|  Problem Solving  |   Tableau / Python   | Predictive Modeling |     2024 – 2028     |
+| 💻 Problem Solving | 📊 Data Handled | 🤖 Focus | 🎓 Degree |
+| :---: | :---: | :---: | :---: |
+| **200+** LeetCode problems | **45K+** records in a single project | Analytics → ML | **B.Tech CSE + AI** |
 
 </div>
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,sql" />
-</p>
+| | |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Data & ML** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white) |
+| **BI & Visualization** | ![Tableau](https://img.shields.io/badge/Tableau-E97628?style=flat-square&logo=tableau&logoColor=white) ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white) |
+| **Web & Backend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
 
-### Data & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,sklearn" />
-</p>
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge\&logo=python\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-
-### BI & Visualization
-
-![Tableau](https://img.shields.io/badge/Tableau-E97628?style=for-the-badge\&logo=tableau\&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge\&logo=google\&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
-
-### Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,git,github,vscode" />
-</p>
+</div>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌌 NASA Exoplanet Analysis</h3>
+### 🌌 NASA Exoplanet Analysis
+Explored **5,000+ confirmed exoplanets** to see how discovery methods and discovery rates have changed over time.
 
-Analyzed **5,000+ exoplanet records** to understand discovery patterns and astronomical detection methods.
+**Highlights**
+- Data cleaning and EDA
+- Discovery-method comparison
+- Year-wise discovery trends
+- Interactive Looker Studio dashboard
 
-<b>Tech</b>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![Looker](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
 
-Python · Pandas · Seaborn · Looker Studio
-
-<br/>
-
-<b>Highlights</b>
-
-• Data cleaning & exploration
-• Discovery-method analysis
-• Temporal trend analysis
-• Interactive visualization
-
-<br/>
-
-<a href="https://github.com/Neeraj-singh140805">
-<img src="https://img.shields.io/badge/View_Project-36BCF7?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+<!-- TODO: replace with the direct repo link -->
+[![View Project](https://img.shields.io/badge/View_Project-36BCF7?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Neeraj-singh140805?tab=repositories)
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🛵 Zomato Delivery Analytics</h3>
+### 🛵 Zomato Delivery Analytics
+Analysed **45K+ delivery records** to find what slows deliveries down and how patterns shift by hour and location.
 
-Analyzed **45K+ delivery records** to investigate operational bottlenecks and delivery-time patterns.
+**Highlights**
+- Delivery-time distribution
+- Multi-order impact analysis
+- Peak-hour patterns
+- Geographic visualisation
 
-<b>Tech</b>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 
-Python · Pandas · Matplotlib · Seaborn
-
-<br/>
-
-<b>Highlights</b>
-
-• Delivery-time analysis
-• Multi-order investigation
-• Peak-hour analysis
-• Geographic visualization
-
-<br/>
-
-<a href="https://github.com/Neeraj-singh140805">
-<img src="https://img.shields.io/badge/View_Project-36BCF7?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+<!-- TODO: replace with the direct repo link -->
+[![View Project](https://img.shields.io/badge/View_Project-36BCF7?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Neeraj-singh140805?tab=repositories)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>📺 Netflix Analytics Dashboard</h3>
+### 📺 Netflix Analytics Dashboard
+Interactive **Tableau dashboard** covering **8,778 titles**: content mix, ratings and release trends.
 
-Interactive Tableau dashboard analyzing **8,778 Netflix titles** across movies, TV shows, ratings and release trends.
+**Highlights**
+- Movies vs TV shows distribution
+- Rating breakdown
+- Release-year trends
+- Filter-driven exploration
 
-<b>Tech</b>
+![Tableau](https://img.shields.io/badge/Tableau-E97628?style=flat-square&logo=tableau&logoColor=white) ![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-555?style=flat-square)
 
-Tableau · Data Cleaning · Data Visualization
-
-<br/>
-
-<b>Highlights</b>
-
-• 8K+ titles analyzed
-• Content-type distribution
-• Rating analysis
-• Release trend visualization
+<!-- TODO: add Tableau Public link -->
+[![View Dashboard](https://img.shields.io/badge/View_Dashboard-36BCF7?style=for-the-badge&logo=tableau&logoColor=black)](https://public.tableau.com/)
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🎓 PADH-AI</h3>
+### 🎓 PADH-AI
+An **AI-powered learning platform** built around personalised study help and **multi-agent** workflows.
 
-An AI-powered educational platform designed around personalized learning and multi-agent AI workflows.
+**Highlights**
+- AI learning assistant
+- Multi-agent architecture
+- Personalised learning paths
+- Automated educational workflows
 
-<b>Tech</b>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Multi-Agent](https://img.shields.io/badge/Multi--Agent_AI-8A2BE2?style=flat-square)
 
-Python · AI · Multi-Agent Systems · Streamlit
-
-<br/>
-
-<b>Highlights</b>
-
-• AI learning assistant
-• Multi-agent architecture
-• Personalized learning
-• Educational workflow automation
+<!-- TODO: replace with the direct repo link -->
+[![View Project](https://img.shields.io/badge/View_Project-36BCF7?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Neeraj-singh140805?tab=repositories)
 
 </td>
 </tr>
@@ -214,61 +144,43 @@ Python · AI · Multi-Agent Systems · Streamlit
 
 ---
 
-# 📊 My Analytics Journey
+## 📊 How I Work With Data
 
-```text
-Raw Data
-   │
-   ▼
-Cleaning & Preparation
-   │
-   ▼
-Exploratory Analysis
-   │
-   ▼
-Visualization
-   │
-   ▼
-Machine Learning
-   │
-   ▼
-Insights
-   │
-   ▼
-Better Decisions
+```mermaid
+flowchart LR
+    A[Raw Data] --> B[Clean & Prepare]
+    B --> C[Explore]
+    C --> D[Visualize]
+    D --> E[Model]
+    E --> F[Insight]
+    F --> G[Decision]
+
+    style A fill:#0D1117,stroke:#36BCF7,color:#fff
+    style B fill:#0D1117,stroke:#36BCF7,color:#fff
+    style C fill:#0D1117,stroke:#36BCF7,color:#fff
+    style D fill:#0D1117,stroke:#36BCF7,color:#fff
+    style E fill:#0D1117,stroke:#36BCF7,color:#fff
+    style F fill:#132A3A,stroke:#36BCF7,color:#fff
+    style G fill:#36BCF7,stroke:#36BCF7,color:#000
 ```
-
-I don't want analytics to stop at **"here is a chart."**
-
-The goal is to answer:
 
 > **What happened? → Why did it happen? → What should we do next?**
 
 ---
 
-# 🧠 Currently Learning
+## 🌱 Currently Focused On
 
-```text
-████████████████████░░  Python / Data Analytics
-██████████████████░░░░  SQL
-██████████████████░░░░  Tableau / BI
-███████████████░░░░░░░  Machine Learning
-████████████░░░░░░░░░░  Data Engineering
-███████████░░░░░░░░░░░  AI Engineering
-```
-
-### Current Focus
-
-* 🔬 Predictive Modeling
-* 📊 Advanced Data Visualization
-* 🧠 Machine Learning
-* 🗄️ Data Engineering
-* 🤖 AI Agents
-* 💻 Problem Solving
+| Area | What I'm working on |
+| :--- | :--- |
+| 🔬 **Predictive Modeling** | Regression and classification with scikit-learn, plus model evaluation |
+| 📊 **Advanced Visualization** | Storytelling dashboards in Tableau and Looker Studio |
+| 🗄️ **Data Engineering** | SQL depth, pipelines and data modeling |
+| 🤖 **AI Agents** | Multi-agent workflows and practical AI apps |
+| 💻 **Problem Solving** | Daily DSA practice on LeetCode |
 
 ---
 
-# 🏆 Coding
+## 🏆 Coding & GitHub Stats
 
 <div align="center">
 
@@ -278,17 +190,11 @@ The goal is to answer:
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Neeraj-singh140805&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9&rank_icon=github" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Neeraj-singh140805&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9&rank_icon=github" height="170"/>
+<img src="https://streak-stats.demolab.com?user=Neeraj-singh140805&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=FF6B6B&currStreakLabel=36BCF7" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neeraj-singh140805&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9" height="170"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Neeraj-singh140805&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=FF6B6B&currStreakLabel=36BCF7" height="180"/>
-
-</div>
-
----
-
-# 📈 GitHub Activity
-
-<div align="center">
+<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Neeraj-singh140805&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&hide_border=true" width="95%"/>
 
@@ -296,46 +202,27 @@ The goal is to answer:
 
 ---
 
-# 🎯 2026 — 2027 Goals
+## 🎯 Goals for 2027
 
-<div align="center">
-
-| Goal                                  | Status |
-| :------------------------------------ | :----: |
-| 📊 Build advanced analytics projects  |   🔄   |
-| 🤖 Build production AI applications   |   🔄   |
-| 🧠 Improve ML fundamentals            |   🔄   |
-| 💻 300+ LeetCode problems             |   🔄   |
-| 🌐 Contribute to open source          |   🔄   |
-| 🚀 Build impactful developer projects |   🔄   |
-
-</div>
+- [ ] Ship 2–3 end-to-end analytics projects (data → dashboard → recommendations)
+- [ ] Build and deploy a production-style AI application
+- [ ] Strengthen ML fundamentals with a published project
+- [ ] Reach **300+** LeetCode problems
+- [ ] Make my first open-source contribution
+- [ ] Land a data / AI internship
 
 ---
 
-# 🤝 Let's Connect
+## 🤝 Let's Connect
 
-I'm interested in:
-
-**Data Analytics · AI · Machine Learning · Open Source · Hackathons · Developer Communities**
-
-If you're building something interesting around **data or AI**, let's connect.
+I'm open to **internships, collaborations, hackathons and open-source work** in **data analytics, ML and AI**. If you're building something with data, I'd love to hear about it.
 
 <div align="center">
 
-<a href="mailto:neeraj140805@gmail.com">
-<img src="https://img.shields.io/badge/Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="mailto:neeraj140805@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/neeraj-singh-496205315/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
-<a href="https://www.linkedin.com/in/neeraj-singh-496205315/">
-<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 ### ✦ Build. Analyze. Learn. Repeat. ✦
 
