@@ -230,7 +230,7 @@ section{padding:100px 0}
   margin-bottom:2.5rem;
 }
 .hero-sub1{
-  color: #e6ecfa;
+  color: #9b6dff;
   font-weight: bold;
 }
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap}
@@ -630,6 +630,9 @@ section{padding:100px 0}
   padding:3px 10px;border-radius:20px;
   width:fit-content;margin-top:auto;
 }
+/* Ensure achievement buttons are visible (don't use project-hover behavior) */
+.achieve-card .overlay-links{margin-top:10px}
+.achieve-card .ov-btn{transform:translateY(0);display:inline-flex;align-items:center;gap:8px}
 
 /* ══════════════════════════════════════════
    TESTIMONIALS
@@ -1162,7 +1165,6 @@ footer{
           <div class="proj-overlay">
             <div class="overlay-links">
               <span class="ov-btn primary"><i class="fa-solid fa-eye"></i> Live Dashboard</span>
-              <span class="ov-btn secondary"><i class="fa-brands fa-github"></i> Code</span>
             </div>
           </div>
         </div>
@@ -1185,7 +1187,6 @@ footer{
           <div class="proj-overlay">
             <div class="overlay-links">
               <span class="ov-btn primary"><i class="fa-solid fa-eye"></i> Live Dashboard</span>
-              <span class="ov-btn secondary"><i class="fa-brands fa-github"></i> Code</span>
             </div>
           </div>
         </div>
@@ -1281,7 +1282,7 @@ footer{
         <div class="achieve-badge" style="background:rgba(91,138,240,.15);color:var(--p);border:1px solid rgba(91,138,240,.3)">Professional Certificate and Achievement</div>
         
         <div class="overlay-links">
-          <span class="ov-btn secondary"><i class="fa-brands"></i><a href="https://ibb.co/KpHnYKVK"> View Certificate</a></span>
+          <a class="ov-btn secondary" href="https://ibb.co/KpHnYKVK" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-certificate"></i> View Certificate</a>
         </div>
       </div>
         <div class="card achieve-card reveal reveal-delay-1">
@@ -1290,7 +1291,7 @@ footer{
         <div class="achieve-org">IIT Roorkee</div>
         <div class="achieve-badge" style="background:rgba(155,109,255,.15);color:var(--v);border:1px solid rgba(155,109,255,.3)">Certificate</div>
         <div class="overlay-links">
-          <span class="ov-btn secondary"><i class="fa-brands"></i><a href="https://ibb.co/DgS2j1gN"> View Certificate</a></span>
+          <a class="ov-btn secondary" href="https://ibb.co/DgS2j1gN" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-certificate"></i> View Certificate</a>
         </div>
       </div>
         <div class="card achieve-card reveal reveal-delay-2">
@@ -1299,7 +1300,7 @@ footer{
         <div class="achieve-org">Newton School of Technology,Rishihood University</div>
         <div class="achieve-badge" style="background:rgba(45,212,160,.15);color:var(--g);border:1px solid rgba(45,212,160,.3)">Certificate</div>
         <div class="overlay-links">
-          <span class="ov-btn secondary hover"><i class="fa-brands"></i><a href="https://ibb.co/DH9VXbmy"> View Certificate</a></span>
+          <a class="ov-btn secondary" href="https://ibb.co/DH9VXbmy" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-certificate"></i> View Certificate</a>
         </div>
       </div>
       
