@@ -13,6 +13,10 @@ import {
 import { PROJECTS, type ProjectItem } from "@/data/portfolio";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { ProjectModal } from "@/components/sections/ProjectModal";
+import { TimeWellSpentFeaturedCard } from "@/components/sections/TimeWellSpentFeaturedCard";
+import { NetflixFeaturedCard } from "@/components/sections/NetflixFeaturedCard";
+import { ZomatoFeaturedCard } from "@/components/sections/ZomatoFeaturedCard";
+import { FutureOfWorkFeaturedCard } from "@/components/sections/FutureOfWorkFeaturedCard";
 
 export function ProjectsSection() {
   const [filter, setFilter] = useState<"all" | "tableau" | "python">("all");
@@ -20,10 +24,17 @@ export function ProjectsSection() {
     null
   );
 
-  const visibleProjects =
+  // Exclude netflix, zomato, and future-of-work here because all three render via FeaturedProjectCard
+  const standardProjects = (
     filter === "all"
       ? PROJECTS
-      : PROJECTS.filter((p) => p.category === filter);
+      : PROJECTS.filter((p) => p.category === filter)
+  ).filter(
+    (p) =>
+      p.id !== "netflix" && p.id !== "zomato" && p.id !== "future-of-work"
+  );
+
+  const showFeaturedTableau = filter === "all" || filter === "tableau";
 
   return (
     <section id="projects" className="relative py-24 sm:py-32">
@@ -38,7 +49,7 @@ export function ProjectsSection() {
           <div className="inline-flex w-fit rounded-2xl border border-sky-400/20 bg-[#070d1f]/80 p-1.5 backdrop-blur-md">
             {(
               [
-                { id: "all", label: "All Projects (4)" },
+                { id: "all", label: "All Projects (5)" },
                 { id: "tableau", label: "Tableau BI" },
                 { id: "python", label: "Python EDA" },
               ] as const
@@ -59,9 +70,18 @@ export function ProjectsSection() {
           </div>
         </div>
 
-        {/* Cinematic Project Cards */}
+        {/* Featured & Case Study Cards */}
         <div className="mt-12 space-y-10">
-          {visibleProjects.map((project, index) => (
+          {showFeaturedTableau ? (
+            <>
+              <TimeWellSpentFeaturedCard />
+              <NetflixFeaturedCard />
+              <ZomatoFeaturedCard />
+              <FutureOfWorkFeaturedCard />
+            </>
+          ) : null}
+
+          {standardProjects.map((project, index) => (
             <motion.article
               key={project.id}
               initial={{ opacity: 0, y: 28 }}
@@ -70,7 +90,7 @@ export function ProjectsSection() {
               transition={{ duration: 0.65, delay: index * 0.06 }}
               className="group glass-panel relative overflow-hidden rounded-3xl transition-all duration-500 hover:border-white/25"
               style={{
-                boxShadow: `0 24px 70px rgba(0, 0, 0, 0.55)`,
+                boxShadow: "0 24px 70px rgba(0, 0, 0, 0.55)",
               }}
             >
               {/* Unique Project Atmospheric Tint */}

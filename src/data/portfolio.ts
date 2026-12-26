@@ -265,22 +265,28 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "netflix",
     number: "01",
-    title: "NETFLIX DATA ANALYSIS",
-    subtitle: "Catalog Composition, Rating & Talent Intelligence Dashboard",
+    title: "NETFLIX DATA INTELLIGENCE",
+    subtitle: "Behind the Screen. Beyond the Numbers.",
     category: "tableau",
     theme: {
-      accent: "#e50914",
+      accent: "#E50914",
       secondary: "#ff4d5a",
-      glow: "rgba(229, 9, 20, 0.28)",
-      badgeBg: "rgba(229, 9, 20, 0.14)",
-      surfaceTint: "linear-gradient(135deg, rgba(229, 9, 20, 0.16), rgba(10, 14, 24, 0.9))",
-      label: "CINEMATIC MEDIA ANALYTICS",
+      glow: "rgba(229, 9, 20, 0.32)",
+      badgeBg: "rgba(229, 9, 20, 0.16)",
+      surfaceTint: "linear-gradient(135deg, rgba(229, 9, 20, 0.18), rgba(8, 8, 8, 0.94))",
+      label: "CINEMATIC DATA INTELLIGENCE",
     },
     image: "/images/netflix.webp",
     datasetSize: "8,778 Netflix titles",
-    tools: ["Tableau", "Microsoft Excel", "Data Cleaning", "Data Analytics"],
+    tools: [
+      "Tableau",
+      "Data Analytics",
+      "Statistical Analysis",
+      "Data Visualization",
+      "Exploratory Data Analysis",
+    ],
     description:
-      "Interactive Tableau analytics experience mapping Netflix's 8,778-title catalog across content formats, maturity ratings, genres, release-year surges, geographies, and prolific creators.",
+      "Exploring Netflix's content library through data analytics, uncovering patterns in genres, ratings, release trends, and global content distribution across 8,778 titles.",
     problemSolved:
       "Transforms an unstructured multi-country media catalog into an interactive intelligence layer for analyzing format balance, rating dominance, genre concentration, and release momentum.",
     keyMetrics: [
@@ -297,28 +303,28 @@ export const PROJECTS: ProjectItem[] = [
       "Built a Directors & Cast Intelligence view identifying Rajiv Chilaka as most prolific director and Shah Rukh Khan as featured actor.",
     ],
     liveUrl:
-      "https://public.tableau.com/app/profile/neeraj.singh1868/viz/Netflix_17779544198340/Dashboard?publish=yes",
-    liveLabel: "Open Tableau Dashboard",
+      "https://public.tableau.com/app/profile/neeraj.singh1868/viz/Netflix_17779544198340/Dashboard",
+    liveLabel: "View Live Dashboard",
   },
   {
     id: "zomato",
     number: "02",
-    title: "ZOMATO DELIVERY ANALYTICS",
-    subtitle: "Last-Mile Logistics Bottleneck & Customer Segmentation",
+    title: "ZOMATO DELIVERY INTELLIGENCE",
+    subtitle: "Beyond Orders. Understanding Every Delivery.",
     category: "tableau",
     theme: {
-      accent: "#f43f5e",
-      secondary: "#f59e0b",
-      glow: "rgba(245, 158, 11, 0.25)",
-      badgeBg: "rgba(244, 63, 94, 0.14)",
-      surfaceTint: "linear-gradient(135deg, rgba(244, 63, 94, 0.14), rgba(245, 158, 11, 0.08))",
+      accent: "#E23744",
+      secondary: "#FF8A45",
+      glow: "rgba(226, 55, 68, 0.28)",
+      badgeBg: "rgba(226, 55, 68, 0.14)",
+      surfaceTint: "linear-gradient(135deg, rgba(226, 55, 68, 0.14), rgba(255, 138, 69, 0.08))",
       label: "OPERATIONAL LOGISTICS TELEMETRY",
     },
     image: "/images/zomato.webp",
     datasetSize: "45,000+ delivery records",
-    tools: ["Tableau", "Microsoft Excel", "Statistical Analysis", "Data Analytics"],
+    tools: ["Tableau", "Statistical Analysis", "Business Intelligence", "Data Analytics", "Microsoft Excel"],
     description:
-      "Diagnostic business intelligence suite analyzing over 45,000 hyperlocal food delivery records to isolate fulfillment bottlenecks across traffic, weather, multi-order batching, and city tiers.",
+      "An end-to-end delivery analytics project analyzing 45,000+ delivery records to uncover operational bottlenecks, delivery-time patterns, and the impact of traffic, weather, and order types on delivery performance.",
     problemSolved:
       "Separates true operational delay drivers from surface assumptions—proving that multi-order route batching impacts fulfillment wait times far more severely than rush-hour traffic alone.",
     keyMetrics: [
@@ -335,7 +341,7 @@ export const PROJECTS: ProjectItem[] = [
       "Formulated operational recommendations around peak-window batch limits and metro rider allocation.",
     ],
     liveUrl:
-      "https://public.tableau.com/app/profile/neeraj.singh1868/viz/Capstone2Dashboard_17769517459070/Dashboard4?publish=yes",
+      "https://public.tableau.com/app/profile/neeraj.singh1868/viz/Capstone2Dashboard_17769517459070/Dashboard4",
     liveLabel: "Open Tableau Dashboard",
   },
   {
@@ -372,7 +378,7 @@ export const PROJECTS: ProjectItem[] = [
       "Delivered actionable, research-backed recommendations for students, working professionals, and enterprise teams.",
     ],
     liveUrl:
-      "https://public.tableau.com/app/profile/neeraj.singh1868/viz/TheFutureofWork2030AIJobsSalariesSkills/Dashboard?publish=yes",
+      "https://public.tableau.com/app/profile/neeraj.singh1868/viz/TheFutureofWork2030AIJobsSalariesSkills/Dashboard",
     liveLabel: "Open Tableau Dashboard",
   },
   {
